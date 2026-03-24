@@ -1,4 +1,4 @@
-# 🍕 Restaurant Rating Analysis
+# Restaurant Rating Analysis
 
 > **Analyse des facteurs qui influencent la note des restaurants**  
 > Projet Data Science — Python · Pandas · Scikit-learn · Streamlit
@@ -10,7 +10,7 @@
 
 ---
 
-## 🎯 Objectif
+##  Objectif
 
 Ce projet analyse un dataset de **9 000+ restaurants** (Zomato) pour répondre à la question :
 
@@ -20,19 +20,19 @@ Il s'agit d'un projet complet de bout en bout : nettoyage des données, analyse 
 
 ---
 
-## 📊 Insights clés
+##  Insights clés
 
 | Observation | Détail |
 |---|---|
-| 📈 **Les votes = popularité** | Corrélation positive entre nombre de votes et note |
-| 💰 **Prix ≠ qualité** | Les restaurants de gamme moyenne (prix 2/4) ont parfois de meilleures notes que le luxe |
-| 🚴 **Livraison en ligne** | Les restaurants proposant la livraison ont en moyenne **+0.3 point** de note |
-| 🍽️ **Cuisine nord-indienne** | Type de cuisine le plus représenté, avec une note moyenne correcte |
-| 🏙️ **New Delhi** | Ville avec le plus grand nombre de restaurants dans le dataset |
+|  **Les votes = popularité** | Corrélation positive entre nombre de votes et note |
+|  **Prix ≠ qualité** | Les restaurants de gamme moyenne (prix 2/4) ont parfois de meilleures notes que le luxe |
+|  **Livraison en ligne** | Les restaurants proposant la livraison ont en moyenne **+0.3 point** de note |
+| **Cuisine nord-indienne** | Type de cuisine le plus représenté, avec une note moyenne correcte |
+| **New Delhi** | Ville avec le plus grand nombre de restaurants dans le dataset |
 
 ---
 
-## 🗂️ Structure du projet
+##  Structure du projet
 
 ```
 restaurant-analysis/
@@ -63,7 +63,7 @@ restaurant-analysis/
 
 ---
 
-## 🚀 Lancer le projet
+##  Lancer le projet
 
 ### 1. Cloner le repo
 ```bash
@@ -111,7 +111,7 @@ streamlit run dashboard/app.py
 
 ---
 
-## 📈 Résultats du modèle
+##  Résultats du modèle
 
 | Modèle | Tâche | MAE | R² / Accuracy |
 |---|---|---|---|
@@ -123,7 +123,7 @@ streamlit run dashboard/app.py
 
 ---
 
-## 🛠️ Stack technique
+##  Stack technique
 
 | Outil | Usage |
 |---|---|
@@ -136,19 +136,19 @@ streamlit run dashboard/app.py
 
 ---
 
-## 📸 Aperçu du Dashboard
+##  Aperçu du Dashboard
 
 > *Interface Streamlit avec filtres interactifs, graphiques et module de prédiction*
 
 ---
 
-## 🤝 Contribuer
+##  Contribuer
 
 Les contributions sont les bienvenues ! N'hésite pas à ouvrir une issue ou une pull request.
 
 ---
 
-## 📄 Licence
+##  Licence
 
 MIT License — Libre d'utilisation pour tout projet personnel ou académique.
 
